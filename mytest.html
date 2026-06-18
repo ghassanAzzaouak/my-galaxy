@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>Game Card</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-pink-200 p-10 flex justify-centre items-center
+ ">
+
+  <div class="w-96 bg-yellow-200 p-4">
+
+    <img
+      src="https://upload.wikimedia.org/wikipedia/en/b/b6/Poppy_Playtime_cover.jpg"
+      class="w-full h-48 object-cover">
+
+    <h1 class="text-2xl mt-4">
+    Popy playtime
+    </h1>
+
+    <p class="mt-2">
+     Poppy Playtime is an episodic puzzle survival horror video game series first developed and published in October 2021 by American indie developer Mob Entertainment.[a] The game is set in an abandoned factory owned by the fictional toy company Playtime Co. The player controls a former employee who receives a letter inviting them back to the factory years after the company's staff disappeared without a trace.
+    </p>
+
+    <button
+      id="likeBtn"
+      class="mt-4 bg-red-500 text-white px-4 py-2">
+      Like ❤️
+    </button>
+
+    <p id="counter" class="mt-2">
+      Likes: 0
+    </p>
+
+  </div> 
+
+  <script>
+    let likes = 1;
+
+    document.getElementById("likeBtn").onclick = function () {
+      likes++;
+      document.getElementById("counter").innerText =
+        "Likes: " + likes;
+    };
+  </script>
+
+</body>
+</html>
